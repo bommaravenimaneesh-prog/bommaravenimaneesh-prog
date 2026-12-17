@@ -76,13 +76,6 @@ I'm a Computer Science Engineering student passionate about software development
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bommaravenimaneesh-prog&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ## 🏆 What I'm Working On
 
